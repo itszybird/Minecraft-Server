@@ -1,4 +1,4 @@
-# Chigga Gang Minecraft Server
+# 🎮 Chigga Gang Minecraft Server
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
@@ -6,20 +6,20 @@
 ![Forge](https://img.shields.io/badge/Forge-47.4.0-orange)
 ![Docker](https://img.shields.io/badge/Docker-Compose-blue)
 
-Configuration and player setup guide for the **Chigga Gang** Minecraft Forge server, powered by [`itzg/minecraft-server`](https://github.com/itzg/docker-minecraft-server).
+Configuration and player setup guide for the **Chigga Gang** Minecraft server, powered by [`itzg/minecraft-server`](https://github.com/itzg/docker-minecraft-server).
 
 ---
 
-## Table of Contents
+## 📚 Table of Contents
 
-- [Server Details](#server-details)
-- [Tailscale Setup & Sign-In](#tailscale-setup--sign-in)
-- [Steps to Joining the Server](#steps-to-joining-the-server)
-- [Disclaimer](#disclaimer)
+- [📋 Server Details](#server-details)
+- [🔒 Tailscale Setup & Sign-In](#tailscale-setup--sign-in)
+- [🎮 Steps to Joining the Server](#steps-to-joining-the-server)
+- [⚠️ Disclaimer](#disclaimer)
 
 ---
 
-## Server Details
+## 📋 Server Details
 
 | Setting | Value |
 | :--- | :--- |
@@ -31,30 +31,30 @@ Configuration and player setup guide for the **Chigga Gang** Minecraft Forge ser
 
 ---
 
-## Tailscale Setup & Sign-In
+## 🔒 Tailscale Setup & Sign-In
 
 This server can be accessed privately through **Tailscale** without exposing it directly to the public internet.
 
 Complete these steps before launching Minecraft:
 
-1. **Download & Install Tailscale**
+1. **⬇️ Download & Install Tailscale**
 
    - Go to [tailscale.com/download](https://tailscale.com/download).
    - Download and install the client for your operating system (Windows, macOS, or Linux).
 
-2. **Create an Account & Sign In**
+2. **🔑 Create an Account & Sign In**
 
    - Open the Tailscale app and click **Log in** (system tray on Windows, menu bar on macOS), or sign in directly at [login.tailscale.com](https://login.tailscale.com).
    - Sign in with Google, Microsoft, GitHub, Apple, or another supported provider.
    - Approve and connect your device when prompted.
 
-3. **Accept the Server Invite**
+3. **✅ Accept the Server Invite**
 
    - Send the email/account you used for Tailscale to the server administrator.
    - Open the invite link from the admin, or accept the shared machine invite in your [Tailscale Admin Console](https://login.tailscale.com/admin).
    - Confirm the server appears in your Tailscale device list.
 
-4. **Verify Connection & Copy Server IP**
+4. **🌐 Verify Connection & Copy Server IP**
 
    - Make sure your Tailscale client status shows **Connected**.
    - Find the server in your Tailscale device list (or at [login.tailscale.com/admin](https://login.tailscale.com/admin)) and copy its **Tailscale IPv4 address** (`100.x.x.x`).
@@ -62,11 +62,11 @@ Complete these steps before launching Minecraft:
 
 ---
 
-## Steps to Joining the Server
+## 🎮 Steps to Joining the Server
 
-> **Note:** Whitelist and online mode are enabled. You must own an official Minecraft: Java Edition account, be connected to Tailscale (if required by the host), and ask the server admin to add your username to the whitelist.
+> **📝 Note:** Whitelist and online mode are enabled. You must own an official Minecraft: Java Edition account, be connected to Tailscale (if required by the host), and ask the server admin to add your username to the whitelist.
 
-1. **Install a Launcher & Sign In**
+1. **🚀 Install a Launcher & Sign In**
 
    Choose one of the supported modpack launchers below:
 
@@ -80,25 +80,32 @@ Complete these steps before launching Minecraft:
      - Sign in at [modrinth.com/login](https://modrinth.com/login)
      - Sign in with your Microsoft/Minecraft account inside the app to play
 
-2. **Install the Modpack**
+2. **📦 Install the Modpack**
 
    - Install **Minecraft `1.20.1`** with **Forge `47.4.0`**.
    - Install the server's modpack *(add modpack link here)*.
 
-3. **Connect Tailscale & Request Whitelist Access**
+3. **🛡️ Connect Tailscale & Request Whitelist Access**
 
    - Complete [Tailscale Setup & Sign-In](#tailscale-setup--sign-in) and confirm Tailscale is connected.
    - Send your Minecraft username to the server administrator so you can be added to the whitelist.
 
-4. **Connect to the Server**
+4. **🎨 Enable Resource Packs**
 
-   - Launch the game and go to **Multiplayer** -> **Add Server**.
-   - Enter the server address: `<TAILSCALE_IP>:25566` *(or `<SERVER_IP>:25566` if connecting directly)*.
+   - Launch Minecraft and go to **Options** -> **Resource Packs**.
+   - Enable all available resource packs (move them from **Available** to **Selected**), then click **Done**.
+
+5. **🕹️ Connect to the Server**
+
+   > **📌 Before connecting:** Send your Minecraft username to the server owner so they can add you to the whitelist.
+
+   - From the main menu, go to **Multiplayer** -> **Add Server**.
+   - Enter the server address by replacing '<TAILSCALE_IP>' with one copied from Tailscale: `<TAILSCALE_IP>:25566`.
    - Click **Done** and join the server.
 
 ---
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 All third-party websites, tools, services, launchers, modpacks, and external resources mentioned or used in this repository—including, but not limited to, Minecraft, Forge, CurseForge, Modrinth, Tailscale, Docker, `itzg/docker-minecraft-server`, and any linked external sites—are **not affiliated with, endorsed by, sponsored by, or officially connected to** this repository or server in any way.
 
