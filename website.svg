@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="64" viewBox="0 0 220 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4DA3FF"/>
+      <stop offset="100%" stop-color="#1769C2"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="219" height="63" rx="13.5" fill="url(#bg)" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+  <rect x="1.5" y="1.5" width="217" height="28" rx="12" fill="url(#shine)"/>
+
+  <g transform="translate(32, 17)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="15" cy="15" r="12"/>
+    <path d="M3 15h24"/>
+    <path d="M15 3c4 3.5 6 7.5 6 12s-2 8.5-6 12c-4-3.5-6-7.5-6-12S11 6.5 15 3z"/>
+  </g>
+
+  <text x="66" y="25" fill="#FFFFFF" fill-opacity="0.82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Visit</text>
+  <text x="66" y="45" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700">Website</text>
+</svg>
