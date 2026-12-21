@@ -10,11 +10,13 @@
 
 **Chigga Gang** Minecraft Forge 服务器的配置与玩家加入指南，基于 [`itzg/minecraft-server`](https://github.com/itzg/docker-minecraft-server) 构建。
 
-<sub><strong>整合包下载</strong></sub>
+<sub><strong>整合包与网站</strong></sub>
 
 <a href="https://github.com/itszybird/Minecraft-Server/releases/download/Release/Curseforge-Pack.0.0.1.zip" target="_blank"><img src="./curseforge.svg" alt="下载 CurseForge" width="180"></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/itszybird/Minecraft-Server/releases/download/Release/Modrinth-Pack.0.0.1.mrpack" target="_blank"><img src="./modrinth.svg" alt="下载 Modrinth" width="180"></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://itszybird.github.io/Minecraft-Server/" target="_blank"><img src="./website.svg" alt="访问网站" width="180"></a>
 
 </div>
 

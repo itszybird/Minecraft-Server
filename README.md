@@ -10,11 +10,13 @@
 
 Configuration and player setup guide for the **Chigga Gang** Minecraft server, powered by [`itzg/minecraft-server`](https://github.com/itzg/docker-minecraft-server).
 
-<sub><strong>Modpack Download</strong></sub>
+<sub><strong>Modpack &amp; Website</strong></sub>
 
 <a href="https://github.com/itszybird/Minecraft-Server/releases/download/Release/Curseforge-Pack.0.0.1.zip" target="_blank"><img src="./curseforge.svg" alt="Download CurseForge" width="180"></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/itszybird/Minecraft-Server/releases/download/Release/Modrinth-Pack.0.0.1.mrpack" target="_blank"><img src="./modrinth.svg" alt="Download Modrinth" width="180"></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://itszybird.github.io/Minecraft-Server/" target="_blank"><img src="./website.svg" alt="Visit Website" width="180"></a>
 
 </div>
 
