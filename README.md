@@ -20,6 +20,12 @@ Configuration and player setup guide for the **Chigga Gang** Minecraft server, p
 
 </div>
 
+<div align="center">
+
+<img src="./preview.png" alt="Minecraft server preview" width="900">
+
+</div>
+
 ---
 
 ## 📚 Table of Contents

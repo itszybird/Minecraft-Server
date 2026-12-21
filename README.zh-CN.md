@@ -20,6 +20,12 @@
 
 </div>
 
+<div align="center">
+
+<img src="./preview.png" alt="Minecraft 服务器预览" width="900">
+
+</div>
+
 ---
 
 ## 📚 目录
