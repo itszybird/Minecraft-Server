@@ -1,3 +1,5 @@
+<div align="center">
+
 # 🎮 Chigga Gang Minecraft Server
 
 [English](README.md) | [简体中文](README.zh-CN.md)
@@ -7,6 +9,8 @@
 ![Docker](https://img.shields.io/badge/Docker-Compose-blue)
 
 Configuration and player setup guide for the **Chigga Gang** Minecraft server, powered by [`itzg/minecraft-server`](https://github.com/itzg/docker-minecraft-server).
+
+</div>
 
 ---
 
@@ -66,17 +70,23 @@ Complete these steps before launching Minecraft:
 
 > **📝 Note:** Whitelist and online mode are enabled. You must own an official Minecraft: Java Edition account, be connected to Tailscale (if required by the host), and ask the server admin to add your username to the whitelist.
 
-1. **🚀 Install a Launcher & Sign In**
+<table>
+  <tr>
+    <td><strong>1. 🚀 Install a Launcher & Sign In</strong></td>
+    <td align="right">
+      <a href="https://www.curseforge.com/download/app" target="_blank"><img src="./curseforge.svg" alt="Download CurseForge" width="220"></a>
+      <a href="https://modrinth.com/app" target="_blank"><img src="./modrinth.svg" alt="Download Modrinth" width="220"></a>
+    </td>
+  </tr>
+</table>
 
    Choose one of the supported modpack launchers below:
 
    - **CurseForge**
-     - Download the app: [curseforge.com/download/app](https://www.curseforge.com/download/app)
      - Sign in via **Login / My Account** at [curseforge.com](https://www.curseforge.com)
      - Sign in with your Microsoft/Minecraft account inside the launcher when starting the game
 
    - **Modrinth**
-     - Download the app: [modrinth.com/app](https://modrinth.com/app)
      - Sign in at [modrinth.com/login](https://modrinth.com/login)
      - Sign in with your Microsoft/Minecraft account inside the app to play
 

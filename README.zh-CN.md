@@ -1,3 +1,5 @@
+<div align="center">
+
 # 🎮 Chigga Gang Minecraft 服务器
 
 [English](README.md) | [简体中文](README.zh-CN.md)
@@ -7,6 +9,8 @@
 ![Docker](https://img.shields.io/badge/Docker-Compose-blue)
 
 **Chigga Gang** Minecraft Forge 服务器的配置与玩家加入指南，基于 [`itzg/minecraft-server`](https://github.com/itzg/docker-minecraft-server) 构建。
+
+</div>
 
 ---
 
@@ -66,17 +70,23 @@
 
 > **📝 提示：** 本服务器已开启白名单与正版验证。你需要拥有正版 Minecraft: Java 版账号、已连接 Tailscale（如服主要求），并联系服务器管理员将你的游戏用户名加入白名单。
 
-1. **🚀 安装启动器并登录**
+<table>
+  <tr>
+    <td><strong>1. 🚀 安装启动器并登录</strong></td>
+    <td align="right">
+      <a href="https://www.curseforge.com/download/app" target="_blank"><img src="./curseforge.svg" alt="下载 CurseForge" width="220"></a>
+      <a href="https://modrinth.com/app" target="_blank"><img src="./modrinth.svg" alt="下载 Modrinth" width="220"></a>
+    </td>
+  </tr>
+</table>
 
    选择以下任意一种整合包启动器：
 
    - **CurseForge**
-     - 下载客户端：[curseforge.com/download/app](https://www.curseforge.com/download/app)
      - 前往 [curseforge.com](https://www.curseforge.com) 右上角点击 **Login / My Account** 登录
      - 启动游戏时，在启动器内登录正版 Microsoft / Minecraft 账号
 
    - **Modrinth**
-     - 下载客户端：[modrinth.com/app](https://modrinth.com/app)
      - 登录页面：[modrinth.com/login](https://modrinth.com/login)
      - 游玩时同样需在客户端内登录 Microsoft / Minecraft 正版账号
 
