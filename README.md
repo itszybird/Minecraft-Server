@@ -10,6 +10,12 @@
 
 Configuration and player setup guide for the **Chigga Gang** Minecraft server, powered by [`itzg/minecraft-server`](https://github.com/itzg/docker-minecraft-server).
 
+<sub><strong>Modpack Download</strong></sub>
+
+<a href="https://github.com/itszybird/Minecraft-Server/releases/download/Release/Curseforge-Pack.0.0.1.zip" target="_blank"><img src="./curseforge.svg" alt="Download CurseForge" width="180"></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/itszybird/Minecraft-Server/releases/download/Release/Modrinth-Pack.0.0.1.mrpack" target="_blank"><img src="./modrinth.svg" alt="Download Modrinth" width="180"></a>
+
 </div>
 
 ---
@@ -70,15 +76,7 @@ Complete these steps before launching Minecraft:
 
 > **📝 Note:** Whitelist and online mode are enabled. You must own an official Minecraft: Java Edition account, be connected to Tailscale (if required by the host), and ask the server admin to add your username to the whitelist.
 
-<table>
-  <tr>
-    <td><strong>1. 🚀 Install a Launcher & Sign In</strong></td>
-    <td align="right">
-      <a href="https://www.curseforge.com/download/app" target="_blank"><img src="./curseforge.svg" alt="Download CurseForge" width="220"></a>
-      <a href="https://modrinth.com/app" target="_blank"><img src="./modrinth.svg" alt="Download Modrinth" width="220"></a>
-    </td>
-  </tr>
-</table>
+1. **🚀 Install a Launcher & Sign In**
 
    Choose one of the supported modpack launchers below:
 

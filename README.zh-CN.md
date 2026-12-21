@@ -10,6 +10,12 @@
 
 **Chigga Gang** Minecraft Forge 服务器的配置与玩家加入指南，基于 [`itzg/minecraft-server`](https://github.com/itzg/docker-minecraft-server) 构建。
 
+<sub><strong>整合包下载</strong></sub>
+
+<a href="https://github.com/itszybird/Minecraft-Server/releases/download/Release/Curseforge-Pack.0.0.1.zip" target="_blank"><img src="./curseforge.svg" alt="下载 CurseForge" width="180"></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/itszybird/Minecraft-Server/releases/download/Release/Modrinth-Pack.0.0.1.mrpack" target="_blank"><img src="./modrinth.svg" alt="下载 Modrinth" width="180"></a>
+
 </div>
 
 ---
@@ -70,15 +76,7 @@
 
 > **📝 提示：** 本服务器已开启白名单与正版验证。你需要拥有正版 Minecraft: Java 版账号、已连接 Tailscale（如服主要求），并联系服务器管理员将你的游戏用户名加入白名单。
 
-<table>
-  <tr>
-    <td><strong>1. 🚀 安装启动器并登录</strong></td>
-    <td align="right">
-      <a href="https://www.curseforge.com/download/app" target="_blank"><img src="./curseforge.svg" alt="下载 CurseForge" width="220"></a>
-      <a href="https://modrinth.com/app" target="_blank"><img src="./modrinth.svg" alt="下载 Modrinth" width="220"></a>
-    </td>
-  </tr>
-</table>
+1. **🚀 安装启动器并登录**
 
    选择以下任意一种整合包启动器：
 
