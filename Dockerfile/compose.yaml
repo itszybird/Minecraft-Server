@@ -1,12 +1,13 @@
 services:
   cursed-mc:
     image: itzg/minecraft-server:java17 # Changed from 'latest' to 'java17' for better compatibility with 1.20.1
-    container_name: cursedwalking
+    container_name: MC-Cursed
     restart: unless-stopped
     tty: true
     stdin_open: true
     ports:
-      - "25566:25566"
+      - "25566:25565"
+      - "24455:24455/udp"
     environment:
       #Cursedforge
       EULA: "TRUE"
@@ -25,19 +26,21 @@ services:
       DIFFICULTY: "3"
       FORCE_GAMEMODE: "true"
       ENABLE_COMMAND_BLOCK: "true"
-      ENTITY_BROADCAST_RANGE_PERCENTAGE: "10"
+      ENTITY_BROADCAST_RANGE_PERCENTAGE: "100"
       SIMULATION_DISTANCE: "6"
-      VIEW_DISTANCE: "16"
+      VIEW_DISTANCE: "12"
       SPAWN_PROTECTION: "0"
       LEVEL: "Cursed"
       
       #Optimization
-      PAUSE_WHEN_EMPTY_SECONDS: "65"
+      ENABLE_AUTOPAUSE: "true"
+      AUTOPAUSE_TIMEOUT_EST: "65"
+      AUTOPAUSE_TIMEOUT_INIT: "300"
       MAX_TICK_TIME: "-1"
-      NETWORK_MAX_TIMEOUT: "120"
-      REGION_FILE_COMPRESSION: "lz4"
+      JVM_DD_OPTS: "fml.readTimeout:120"
       SYNC_CHUNK_WRITES: "false"
       ENABLE_WHITELIST: "true"
+      HIDE_ONLINE_PLAYERS: "true"
       NETWORK_COMPRESSION_THRESHOLD: "128"
       ENFORCE_SECURE_PROFILE: "false"
       ALLOW_FLIGHT: "true"
@@ -48,10 +51,8 @@ services:
       UID: "1006"
       GID: "100"
       ICON: "https://i.imgur.com/iucMgyY.png"
-      SERVER_PORT: "25566"
       ENABLE_ROLLING_LOGS: "true"
-      ENABLE_RCON: "true"
-      RCON_PASSWORD: "@Morph0118"
+      
     logging:
       driver: "json-file"
       options:

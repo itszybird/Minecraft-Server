@@ -83,7 +83,7 @@ Complete these steps before launching Minecraft:
 2. **📦 Install the Modpack**
 
    - Install **Minecraft `1.20.1`** with **Forge `47.4.0`**.
-   - Install the server's modpack *(add modpack link here)*.
+   - Install the server's modpack *([Link Here: Release Page](https://github.com/itszybird/Minecraft-Server/releases/tag/Release))*.
 
 3. **🛡️ Connect Tailscale & Request Whitelist Access**
 

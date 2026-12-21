@@ -83,7 +83,7 @@
 2. **📦 安装整合包**
 
    - 安装 **Minecraft `1.20.1`** 与 **Forge `47.4.0`**。
-   - 安装服务器使用的整合包 *（在此处添加整合包下载链接）*。
+   - 安装服务器使用的整合包 *（[整合包下载：Release 页面](https://github.com/itszybird/Minecraft-Server/releases/tag/Release)）*。
 
 3. **🛡️ 连接 Tailscale 并申请白名单**
 
