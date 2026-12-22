@@ -88,6 +88,8 @@ Complete these steps before launching Minecraft:
 
    Choose one of the supported modpack launchers below:
 
+   - Send your Minecraft username to the server owner before joining the server.
+
    - **CurseForge**
      - Sign in via **Login / My Account** at [curseforge.com](https://www.curseforge.com)
      - Sign in with your Microsoft/Minecraft account inside the launcher when starting the game

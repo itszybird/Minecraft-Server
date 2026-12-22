@@ -88,6 +88,8 @@
 
    选择以下任意一种整合包启动器：
 
+   - 加入服务器前，请将你的 Minecraft 用户名发送给服务器服主。
+
    - **CurseForge**
      - 前往 [curseforge.com](https://www.curseforge.com) 右上角点击 **Login / My Account** 登录
      - 启动游戏时，在启动器内登录正版 Microsoft / Minecraft 账号
