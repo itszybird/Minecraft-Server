@@ -49,7 +49,7 @@ Configuration and player setup guide for the **Chigga Gang** Minecraft server, p
 
 ---
 
-## 🔒 Tailscale Setup & Sign-In
+## 🔒 Tailscale Setup & Sign-In — Required Before Joining
 
 This server can be accessed privately through **Tailscale** without exposing it directly to the public internet.
 
@@ -87,7 +87,7 @@ Complete these steps before launching Minecraft:
 
 ---
 
-## 🎮 Steps to Joining the Server
+## 🎮 Steps to Joining the Server — Only After Tailscale Setup
 
 > **📝 Note:** Whitelist and online mode are enabled. You must own an official Minecraft: Java Edition account, be connected to Tailscale (if required by the host), and ask the server admin to add your username to the whitelist.
 
