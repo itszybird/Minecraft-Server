@@ -76,6 +76,13 @@
 
    - 确保 Tailscale 客户端状态显示为 **Connected**（已连接）。
    - 在客户端设备列表（或 [login.tailscale.com/admin](https://login.tailscale.com/admin)）中找到服务器，复制其 **Tailscale IPv4 地址**（`100.x.x.x`）。
+
+   <div align="center">
+
+   <img src="./tailscale.png" alt="Tailscale 设备列表页面，展示 Copy Address Here 按钮" width="900">
+
+   </div>
+
    - 在 Minecraft 中使用 `<TAILSCALE_IP>:25566` 进行连接。
 
 ---

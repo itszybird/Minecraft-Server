@@ -76,6 +76,13 @@ Complete these steps before launching Minecraft:
 
    - Make sure your Tailscale client status shows **Connected**.
    - Find the server in your Tailscale device list (or at [login.tailscale.com/admin](https://login.tailscale.com/admin)) and copy its **Tailscale IPv4 address** (`100.x.x.x`).
+
+   <div align="center">
+
+   <img src="./tailscale.png" alt="Tailscale Machines page showing the Copy Address Here button" width="900">
+
+   </div>
+
    - Use `<TAILSCALE_IP>:25566` when connecting in Minecraft.
 
 ---
