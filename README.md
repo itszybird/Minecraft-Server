@@ -31,7 +31,7 @@ Configuration and player setup guide for the **Chigga Gang** Minecraft server, p
 ## 📚 Table of Contents
 
 - [📋 Server Details](#server-details)
-- [🔒 Tailscale Setup & Sign-In](#tailscale-setup--sign-in)
+- [🔒 Tailscale Setup & Sign-In — Required Before Joining](#tailscale-setup--sign-in)
 - [🎮 Steps to Joining the Server](#steps-to-joining-the-server)
 - [⚠️ Disclaimer](#disclaimer)
 
