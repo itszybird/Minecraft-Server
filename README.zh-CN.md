@@ -107,8 +107,19 @@
 
 2. **📦 安装整合包**
 
-   - 安装 **Minecraft `1.20.1`** 与 **Forge `47.4.0`**。
-   - 安装服务器使用的整合包 *（[整合包下载：Release 页面](https://github.com/itszybird/Minecraft-Server/releases/tag/Release)）*。
+   - 从 [Release 页面](https://github.com/itszybird/Minecraft-Server/releases/tag/Release) 下载整合包。
+
+   - **CurseForge**
+     - 下载 `Curseforge-Pack.0.0.1.zip`。
+     - 打开 CurseForge 启动器并进入 **Minecraft**。
+     - 点击 **Create Custom Profile**，选择 **Import**，然后选择已下载的 ZIP 文件。
+
+   - **Modrinth**
+     - 下载 `Modrinth-Pack.0.0.1.mrpack`。
+     - 打开 Modrinth 客户端并点击 **Create profile** 或 **Import profile**。
+     - 选择 **From file**，然后选择已下载的 MRPACK 文件。
+
+   - 启动器会自动配置所需的 Minecraft 和模组加载器版本。
 
 3. **🛡️ 连接 Tailscale 并申请白名单**
 

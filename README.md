@@ -107,8 +107,19 @@ Complete these steps before launching Minecraft:
 
 2. **📦 Install the Modpack**
 
-   - Install **Minecraft `1.20.1`** with **Forge `47.4.0`**.
-   - Install the server's modpack *([Link Here: Release Page](https://github.com/itszybird/Minecraft-Server/releases/tag/Release))*.
+   - Download the modpack from the [Release Page](https://github.com/itszybird/Minecraft-Server/releases/tag/Release).
+
+   - **CurseForge**
+     - Download `Curseforge-Pack.0.0.1.zip`.
+     - Open the CurseForge launcher and go to **Minecraft**.
+     - Click **Create Custom Profile**, select **Import**, and choose the downloaded ZIP file.
+
+   - **Modrinth**
+     - Download `Modrinth-Pack.0.0.1.mrpack`.
+     - Open the Modrinth app and click **Create profile** or **Import profile**.
+     - Select **From file** and choose the downloaded MRPACK file.
+
+   - Launchers will set up the required Minecraft and mod loader versions automatically.
 
 3. **🛡️ Connect Tailscale & Request Whitelist Access**
 
