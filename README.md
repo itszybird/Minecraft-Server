@@ -131,13 +131,14 @@ Complete these steps before launching Minecraft:
    - Launch Minecraft and go to **Options** -> **Resource Packs**.
    - Enable all available resource packs (move them from **Available** to **Selected**), then click **Done**.
 
-5. **🕹️ Connect to the Server**
+## 🕹️ 5. Connect to the Server
 
-   > **📌 Before connecting:** Send your Minecraft username to the server owner so they can add you to the whitelist.
+> **📌 Before connecting:** Send your Minecraft username to the server owner so they can add you to the whitelist.
 
-   - From the main menu, go to **Multiplayer** -> **Add Server**.
-   - Enter the server address by replacing '<TAILSCALE_IP>' with one copied from Tailscale: `<TAILSCALE_IP>:25566`.
-   - Click **Done** and join the server.
+- From the main menu, go to **Multiplayer** -> **Add Server**.
+- Enter the server address by replacing `<TAILSCALE_IP>` with the Tailscale IPv4 address copied from Tailscale: `<TAILSCALE_IP>:25566`.
+  - **Example:** `100.64.0.10:25566`
+- Click **Done** and join the server.
 
 ---
 
