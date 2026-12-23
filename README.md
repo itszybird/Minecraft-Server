@@ -137,7 +137,7 @@ Complete these steps before launching Minecraft:
 
 - From the main menu, go to **Multiplayer** -> **Add Server**.
 - Enter the server address by replacing `<TAILSCALE_IP>` with the Tailscale IPv4 address copied from Tailscale: `<TAILSCALE_IP>:25566`.
-  - **Example:** `100.64.0.10:25566`
+  - ## **Example:** `100.64.0.10:25566`
 - Click **Done** and join the server.
 
 ---
